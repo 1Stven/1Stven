@@ -1,4 +1,7 @@
 ## Hi there 👋
+Learning programming tools and languages, in progress
+
+🫡
 
 <!--
 **1Stven/1Stven** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
